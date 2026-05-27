@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Veil AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-veil"></div>
+  <header class="site-header"><nav class="navbar"><a class="brand-link" href="index.html"><img src="assets/logo/glow-veil-logo-cropped.png" alt="Glow Veil" class="logo"></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="owner.html">Owner</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="why-choose-us.html">Why Choose Us</a><a href="ratings.html">Ratings</a><a href="ai-glow-guide.html" class="active">AI Assistant</a><a href="contact.html">Contact</a></div></nav></header>
+  <main>
+    <section class="guide-page">
+      <div class="guide-intro reveal"><p class="eyebrow">Glow Veil AI Assistant</p><h1>Always here for your skin.</h1><p>Ask about products, routines, Glow Veil details, the founder, or where to begin.</p></div>
+      <div class="embedded-chat reveal delay-1" id="embeddedGlowGuide"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><img src="assets/logo/glow-veil-logo-cropped.png" alt="Glow Veil" class="footer-logo"><p>Reveal the glow beneath the veil.</p></footer>
+  <div class="glow-chat" id="glowChat"></div><button class="floating-guide" data-open-chat aria-label="Open Glow Veil AI Assistant"><img src="assets/images/models/glow-veil-ai-avatar.png" alt=""></button>
+  <script src="js/main.js"></script><script src="js/animations.js"></script><script src="js/glow-guide.js"></script>
+</body>
+</html>

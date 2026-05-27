@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650">
+  <rect width="500" height="650" rx="42" fill="#FFF7EF"/>
+  <ellipse cx="250" cy="570" rx="128" ry="22" fill="#E8D6C3" opacity=".45"/>
+  <path d="M160 112h180l-22 425c-1 24-20 43-44 43h-48c-24 0-43-19-44-43L160 112Z" fill="#F4DDD2" stroke="#D8B76A" stroke-width="8"/>
+  <rect x="176" y="70" width="148" height="58" rx="16" fill="#3A2A24"/>
+  <rect x="197" y="209" width="106" height="210" rx="20" fill="#FFF7EF" opacity=".86"/>
+  <text x="250" y="294" text-anchor="middle" fill="#3A2A24" font-family="Georgia, serif" font-size="28">Gentle</text>
+  <text x="250" y="330" text-anchor="middle" fill="#D8B76A" font-family="Arial, sans-serif" font-size="17" letter-spacing="3">CLEANSER</text>
+</svg>

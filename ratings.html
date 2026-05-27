@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratings | Glow Veil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-veil"></div>
+  <header class="site-header"><nav class="navbar"><a class="brand-link" href="index.html"><img src="assets/logo/glow-veil-logo-cropped.png" alt="Glow Veil" class="logo"></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="owner.html">Owner</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="why-choose-us.html">Why Choose Us</a><a href="ratings.html" class="active">Ratings</a><a href="ai-glow-guide.html">AI Assistant</a><a href="contact.html">Contact</a></div></nav></header>
+  <main>
+    <section class="ratings-hero">
+      <div class="reveal">
+        <p class="eyebrow">Client Love</p>
+        <h1>Soft skin stories, beautifully rated.</h1>
+        <p>Glow Veil reviews celebrate gentle routines, polished packaging, and the feeling of skin that looks nourished and radiant.</p>
+      </div>
+      <div class="rating-score reveal delay-1">
+        <span class="score-number">4.9</span>
+        <span class="stars" aria-label="Five star rating">★★★★★</span>
+        <p>Average client experience rating</p>
+      </div>
+    </section>
+    <section class="rating-grid">
+      <article class="rating-card reveal"><span class="stars">★★★★★</span><p>"The Radiance Serum gives my routine such a soft luxury finish. My skin looks fresh and glowy."</p><strong>Naledi M.</strong></article>
+      <article class="rating-card reveal delay-1"><span class="stars">★★★★★</span><p>"The packaging feels premium and the Face Cream is my favourite evening step."</p><strong>Kiara P.</strong></article>
+      <article class="rating-card reveal delay-2"><span class="stars">★★★★★</span><p>"Body Butter smells and feels beautiful. It leaves my skin soft without feeling heavy."</p><strong>Ayesha R.</strong></article>
+      <article class="rating-card reveal"><span class="stars">★★★★☆</span><p>"The Gentle Cleanser is soft, elegant, and perfect as the first step in my routine."</p><strong>Thando S.</strong></article>
+    </section>
+    <section class="product-ratings">
+      <div class="section-heading reveal"><p class="eyebrow">Product Ratings</p><h2>Every Glow Veil ritual has a favourite.</h2></div>
+      <div class="rating-bars reveal delay-1">
+        <div><span>Radiance Serum</span><meter min="0" max="5" value="4.9"></meter><strong>4.9</strong></div>
+        <div><span>Gentle Cleanser</span><meter min="0" max="5" value="4.8"></meter><strong>4.8</strong></div>
+        <div><span>Face Cream</span><meter min="0" max="5" value="4.9"></meter><strong>4.9</strong></div>
+        <div><span>Body Butter</span><meter min="0" max="5" value="5"></meter><strong>5.0</strong></div>
+      </div>
+    </section>
+    <section class="rating-form-section reveal">
+      <div>
+        <p class="eyebrow">Share Your Glow</p>
+        <h2>Leave a Glow Veil rating.</h2>
+        <p>This static GitHub Pages version stores no submissions, but the form is ready for future connection.</p>
+      </div>
+      <form class="rating-form">
+        <label>Name<input type="text" placeholder="Your name"></label>
+        <label>Product<select><option>Radiance Serum</option><option>Gentle Cleanser</option><option>Face Cream</option><option>Body Butter</option></select></label>
+        <label>Rating<select><option>★★★★★</option><option>★★★★☆</option><option>★★★☆☆</option></select></label>
+        <label>Review<textarea rows="4" placeholder="Tell us about your Glow Veil experience"></textarea></label>
+        <button class="btn btn-primary" type="submit">Send Rating</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><img src="assets/logo/glow-veil-logo-cropped.png" alt="Glow Veil" class="footer-logo"><p>Reveal the glow beneath the veil.</p></footer>
+  <div class="glow-chat" id="glowChat"></div><button class="floating-guide" data-open-chat aria-label="Open Glow Veil AI Assistant"><img src="assets/images/models/glow-veil-ai-avatar.png" alt=""></button>
+  <script src="js/main.js"></script><script src="js/animations.js"></script><script src="js/glow-guide.js"></script>
+</body>
+</html>
